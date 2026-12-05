@@ -13,7 +13,7 @@ This project could serve as the bedrock for fully autonomous retro saving whethe
 
 ## How do I get started?
 
-Please read the rules for contributing, and clone the repo and raise your first PR!
+Please read CONTRIBUTING.md, and clone the repo and raise your first PR!
 
 ## Where can I get more help, if I need it?
 
