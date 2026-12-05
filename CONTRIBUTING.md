@@ -28,7 +28,4 @@ Responsibilities
 
 This project is still very early so feel free to pick issue, or create issue. Make sure you create a new branch for whatever changes you wish to make and raise your first PR!
 
-Working on your first Pull Request? You can learn how from this *free* series, [How to Contribute to an Open Source Project on GitHub](https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github).
-
-
 At this point, you're ready to make your changes! Feel free to ask for help; everyone is a beginner at first :smile_cat:
